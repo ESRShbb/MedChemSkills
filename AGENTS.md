@@ -1,6 +1,6 @@
 # Repository guidance
 
-This repository distributes six independent scientific workflow skills in `skills/`. Read the relevant `SKILL.md` and only the references needed for the requested operation.
+This repository distributes independent scientific workflow skills in `skills/`. Read the relevant `SKILL.md` and only the references needed for the requested operation.
 
 Keep skills independent of private projects, absolute personal paths and one computer's installed application identifiers. Discover native interfaces on the target installation. Preserve source data and use working copies for native operations.
 

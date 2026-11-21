@@ -1,0 +1,53 @@
+{
+  "input": "1M17.cif",
+  "provenance": {
+    "source": "https://www.rcsb.org/structure/1M17",
+    "type": "experimental",
+    "note": "Selected deposited complex; other components retained but hidden."
+  },
+  "protein": "polymer.protein and chain A",
+  "ligand": "chain A and resn AQ4 and resi 999",
+  "colors": [
+    {
+      "selection": "polymer.protein and chain A",
+      "rgb": [
+        0.4,
+        0.68,
+        0.79
+      ]
+    }
+  ],
+  "style": "surface-cartoon",
+  "surface_transparency": 0.91,
+  "ligand_carbon": [
+    1,
+    0.48,
+    0.08
+  ],
+  "size": [
+    1050,
+    800
+  ],
+  "stick_radius": 0.28,
+  "site_buffer": 7,
+  "view": [
+    0.9228531490151152,
+    2.7755575615628914e-17,
+    -0.38515200291947826,
+    0.27645767552721207,
+    -0.6962612154592499,
+    0.6624133705544437,
+    -0.26816640168928046,
+    -0.7177884924176536,
+    -0.6425468552236602,
+    0.0,
+    0.0,
+    -365.68035888671875,
+    23.282310485839844,
+    9.78580379486084,
+    59.312713623046875,
+    288.30517578125,
+    443.0555419921875,
+    -20.0
+  ]
+}

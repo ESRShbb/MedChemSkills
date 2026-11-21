@@ -9,7 +9,7 @@ Start with the installation message in the README. The details below are for man
 1. Download the repository using GitHub's **Code → Download ZIP** and extract it, or run:
 
    ```sh
-   git clone https://github.com/ESRShbb/scientific-workflow-skills.git
+   git clone https://github.com/ESRShbb/MedChemSkills.git
    ```
 
 2. Copy the complete folders you need from `skills/` into the skill location supported by your AI tool. For tools that support project-local `.agents/skills/`, place them there. Keep `SKILL.md`, scripts, references and other supporting files together.
@@ -58,3 +58,11 @@ Windows 上如果 `python` 指向旧解释器，改用 `py -3`。科研软件只
 Windows で `python` が古いインタープリターを指す場合は `py -3` を使ってください。研究用ソフトは必要なものだけをインストールし、有効なライセンスを用意します。フォルダー構成は上の例を参照してください。
 
 `agents/openai.yaml` は一部のツール向けの任意メタデータです。他のエージェントもスキルの手順と関連ファイルを直接読み込めます。スキル本体と詳細な参考資料は現在、英語で管理しています。
+
+## PyMOL
+
+English: Use the PyMOL installation’s Python with `pymol2` and Pillow; run `python scripts/render.py probe` from the skill folder. No fixed PyMOL version is required.
+
+中文：使用能导入 `pymol2` 和 Pillow 的 Python，在技能目录运行 `python scripts/render.py probe`。不限定 PyMOL 版本。
+
+日本語：`pymol2` と Pillow を読み込める Python で、スキルのフォルダーから `python scripts/render.py probe` を実行してください。PyMOL のバージョンは固定しません。

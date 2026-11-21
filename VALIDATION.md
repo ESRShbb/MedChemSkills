@@ -1,10 +1,10 @@
 # Validation scope
 
-Version 0.2.3 is an experimental extraction of practical scientific workflows. This page summarizes local observations as of 2026-10-15; it is not a guarantee of other software versions, machines or agent models.
+This page summarizes local observations for the original six workflows (2026-10-15) and the PyMOL addition (2026-11-20). Results apply to the operations and installations described below.
 
 ## Portable checks
 
-The repository includes 52 synthetic script tests: NMR 22, Prism 12, characterization 5, ChemDraw/OLE 7 and Illustrator 6. These cover the particular inventory, parsing, integrity, summary or job-preparation functions exercised by the fixtures. The figure-format skill is a method and has no script test suite.
+The repository includes 57 portable script tests: NMR 22, Prism 12, characterization 5, ChemDraw/OLE 7, Illustrator 6 and PyMOL configuration 5. These exercise the functions covered by their fixtures. The figure-format skill is a method and has no script test suite.
 
 Run `python -B scripts/validate.py` to repeat the package and script checks. CI does not install or run proprietary applications. Passing these tests does not certify spectra, chemical identities, statistical models or final figures.
 
@@ -20,6 +20,14 @@ Two agent models, Grok and DeepSeek through Pi, exercised representative tasks i
 | ChemDraw/OLE | Native drawing save/reopen and a five-object Word embedding test, including geometry checks. | PowerPoint OLE has not been tested. Some COM stereochemical readings were unstable; static comparisons alone cannot establish stereochemical equivalence. Defaults are configurable: 10 pt text and 0.04 cm ordinary bond width. |
 | Figure format | Agent review of deliberately introduced label and typography problems. | This depends on model judgment and actual rendered inspection, not a deterministic validator. |
 | Illustrator | Illustrator 2021 save/reopen, PNG/PDF export and package/embed checks after moving the working package. | Font substitution has not been fully exercised. Discover the installed COM ProgID; an unversioned identifier was unavailable locally. |
+
+## PyMOL: public example on Windows (2026-11-20)
+
+With Python 3.13 and Open-Source PyMOL reporting `3.2.0a`, the capability probe passed. The public 1ATP mmCIF example produced a PSE, transparent 1800 x 1400 overview and site images, a ligand mask, and an SVG composite. In a fresh PyMOL instance both scenes reopened; the structural snapshot (3,084 atoms, one state), overview camera and source hash passed their checks. The composite was visually inspected: the callout locates ATP in the overview and the enlarged panel shows it in its protein context. This example does not annotate contacts or establish interactions.
+
+Five separate native tests passed, covering endpoint ambiguity, rejection of PSE input by the coordinate renderer, failure reporting, and detection of changes to bonds and to a second coordinate state. Run `python -B skills/pymol-figure/scripts/test_render.py` with the PyMOL-enabled interpreter to repeat them. See the [rendering guide](skills/pymol-figure/references/rendering.md) to reproduce the public figure.
+
+The capability probe also passed on Incentive PyMOL 3.1.4.1; the full example was tested on the open-source installation. Existing-PSE visual edits are a guided procedure. Independent-agent execution, other operating systems and opening the same PSE across versions were not tested for this addition.
 
 ## Testing on another installation
 

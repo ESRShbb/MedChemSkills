@@ -1,0 +1,17 @@
+{
+  "input": "1ATP.cif",
+  "provenance": {
+    "source": "https://www.rcsb.org/structure/1ATP",
+    "type": "experimental",
+    "note": "Public demonstration of one protein chain and ATP; no interaction claims. Other source atoms are retained but hidden."
+  },
+  "protein": "polymer.protein and chain E",
+  "ligand": "resn ATP and chain E",
+  "colors": [{"selection": "polymer.protein and chain E", "rgb": [0.28, 0.63, 0.60]}],
+  "ligand_carbon": [0.94, 0.43, 0.10],
+  "style": "surface-cartoon",
+  "surface_transparency": 0.9,
+  "size": [1800, 1400],
+  "rotate": [["y", 150]],
+  "site_buffer": 11
+}

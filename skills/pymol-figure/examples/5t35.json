@@ -1,0 +1,61 @@
+{
+  "input": "5T35.cif",
+  "provenance": {
+    "source": "https://www.rcsb.org/structure/5T35",
+    "type": "experimental",
+    "note": "Selected deposited complex; other components retained but hidden."
+  },
+  "protein": "polymer.protein and chain A+D",
+  "ligand": "chain D and resn 759 and resi 301",
+  "colors": [
+    {
+      "selection": "polymer.protein and chain A",
+      "rgb": [
+        0.48,
+        0.7,
+        0.82
+      ]
+    },
+    {
+      "selection": "polymer.protein and chain D",
+      "rgb": [
+        0.29,
+        0.64,
+        0.53
+      ]
+    }
+  ],
+  "style": "surface-cartoon",
+  "surface_transparency": 0.91,
+  "ligand_carbon": [
+    1,
+    0.48,
+    0.08
+  ],
+  "size": [
+    1050,
+    800
+  ],
+  "stick_radius": 0.28,
+  "site_buffer": 7,
+  "view": [
+    0.20962533809843092,
+    -0.9555771250391414,
+    -0.20719453595364792,
+    -0.9722769612406953,
+    -0.22616534450709186,
+    0.059386425928388074,
+    -0.1036085337589428,
+    0.18900157418899302,
+    -0.9764956101726237,
+    0.0,
+    0.0,
+    -281.4717102050781,
+    19.82964324951172,
+    -24.929059982299805,
+    -9.732124328613281,
+    221.91444396972656,
+    341.02899169921875,
+    -20.0
+  ]
+}

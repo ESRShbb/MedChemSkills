@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = (
     "nmr-processing", "prism-ic50-analysis", "characterization-curation",
-    "chemdraw-ole", "scientific-figure-format", "illustrator-scientific-figure",
+    "chemdraw-ole", "scientific-figure-format", "illustrator-scientific-figure", "pymol-figure",
 )
 
 

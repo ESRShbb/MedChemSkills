@@ -1,4 +1,4 @@
-# Scientific Workflow Skills
+# MedChemSkills
 
 **化学・生命科学の研究に使える AI スキル集**
 
@@ -7,6 +7,16 @@
 AI が NMR ファイルの整理、活性データの集計、化学構造の作図、研究用図版の作成を支援します。
 
 **スキル（skill）**は、AI に渡す作業手順と道具のセットです。インストールしたら、普段の言葉で作業を頼めます。
+
+## PyMOL の作例
+
+| タンパク質キナーゼ · ATP | EGFR · エルロチニブ |
+| --- | --- |
+| [![タンパク質キナーゼ · ATP](docs/gallery/1atp/preview.jpg)](docs/gallery/1atp/README.md) | [![EGFR · エルロチニブ](docs/gallery/1m17/preview.jpg)](docs/gallery/1m17/README.md) |
+| **マウス c-Abl · イマチニブ** | **VHL · MZ1 · BRD4 第2ブロモドメイン** |
+| [![マウス c-Abl · イマチニブ](docs/gallery/1iep/preview.jpg)](docs/gallery/1iep/README.md) | [![VHL · MZ1 · BRD4 第2ブロモドメイン](docs/gallery/5t35/preview.jpg)](docs/gallery/5t35/README.md) |
+
+[全4例を見る：ATP、EGFR、Abl、VHL 三者複合体](docs/gallery/README.md)
 
 ## 何ができる？
 
@@ -18,6 +28,7 @@ AI が NMR ファイルの整理、活性データの集計、化学構造の作
 | [化学構造・反応式の作図](skills/chemdraw-ole/SKILL.md) | ChemDraw で作図し、編集可能な構造を Word に配置。 |
 | [研究用図版のチェック](skills/scientific-figure-format/SKILL.md) | ラベル、文字サイズ、レイアウト、図中の対応関係を確認。 |
 | [Illustrator での図版作成](skills/illustrator-scientific-figure/SKILL.md) | 編集可能な研究用図版の組み立て、修正、書き出し。 |
+| [PyMOL 構造図](skills/pymol-figure/SKILL.md) | タンパク質とリガンドの全体図、結合部位の拡大図、編集可能なシーンを作成。 |
 
 ## インストール方法
 
@@ -25,7 +36,7 @@ AI が NMR ファイルの整理、活性データの集計、化学構造の作
 
 ```text
 このリポジトリの研究用スキルをインストールして：
-https://github.com/ESRShbb/scientific-workflow-skills
+https://github.com/ESRShbb/MedChemSkills
 
 今使っている AI ツールに合った場所に配置して。
 各スキルのスクリプトと参考ファイルも含めて、何をインストールしたか教えて。
@@ -43,11 +54,12 @@ https://github.com/ESRShbb/scientific-workflow-skills
 - 「ChemDraw でこの反応式を描いて、後で編集できるように Word に入れて。」
 - 「この図のラベルとレイアウトを見て、直す箇所を教えて。」
 - 「Illustrator でこれらのパネルを並べて、編集用ファイルと PDF を保存して。」
+- “このリガンドの位置を全体図と拡大図で示し、編集可能な PyMOL セッションも保存して。”
 
 ## 必要なもの
 
 - パソコン上のファイルやプログラムを扱える AI アシスタント。このようなツールを、ここではエージェントと呼びます。
-- 作業に使うソフト。Mnova、Prism、ChemDraw、Word、Illustrator などは別途インストールし、有効なライセンスを用意してください。付属のソフト操作用ツールは主に Windows 向けです。
+- 作業に使うソフト。Mnova、Prism、ChemDraw、Word、Illustrator などは別途インストールし、有効なライセンスを用意してください。付属のソフト操作用ツールは主に Windows 向けです。構造図にはオープンソース版 PyMOL を使用できます。
 
 必要なソフトだけ用意すれば使えます。Python などの設定は、AI に[インストールガイド](INSTALLATION.md#日本語)を読ませて進められます。
 

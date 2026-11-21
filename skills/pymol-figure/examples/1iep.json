@@ -1,0 +1,53 @@
+{
+  "input": "1IEP.cif",
+  "provenance": {
+    "source": "https://www.rcsb.org/structure/1IEP",
+    "type": "experimental",
+    "note": "Selected deposited complex; other components retained but hidden."
+  },
+  "protein": "polymer.protein and chain A",
+  "ligand": "chain A and resn STI and resi 201",
+  "colors": [
+    {
+      "selection": "polymer.protein and chain A",
+      "rgb": [
+        0.61,
+        0.51,
+        0.76
+      ]
+    }
+  ],
+  "style": "surface-cartoon",
+  "surface_transparency": 0.91,
+  "ligand_carbon": [
+    1,
+    0.48,
+    0.08
+  ],
+  "size": [
+    1050,
+    800
+  ],
+  "stick_radius": 0.28,
+  "site_buffer": 7,
+  "view": [
+    0.8583679016798181,
+    -5.551115123125783e-17,
+    0.5130346434362754,
+    0.3945503311994705,
+    0.639186188472499,
+    -0.660129572596462,
+    -0.3279246582923803,
+    0.769052024551005,
+    0.5486569073818596,
+    0.0,
+    0.0,
+    -203.29641723632812,
+    12.356975555419922,
+    54.452537536621094,
+    22.03536033630371,
+    160.2804412841797,
+    246.31239318847656,
+    -20.0
+  ]
+}

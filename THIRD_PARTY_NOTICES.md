@@ -7,3 +7,5 @@ MestReNova/Mnova, GraphPad Prism, ChemDraw, Microsoft Office and Adobe Illustrat
 Some optional Windows helpers import `pywin32`, which must be installed separately and is governed by its own license. It is not vendored here. All other dependencies remain subject to their respective terms. The standard-library test suite does not require proprietary applications or `pywin32`.
 
 Supply only input data and artwork you have permission to use. No private research datasets or licensed native examples are included.
+
+PyMOL and Pillow are optional external dependencies, not bundled or relicensed. The example references RCSB PDB entry 1ATP; download the coordinates separately and cite the entry and its primary publication when using its structural findings.
