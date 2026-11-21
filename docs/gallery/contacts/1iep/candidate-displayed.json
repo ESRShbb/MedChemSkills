@@ -1,0 +1,112 @@
+{
+  "source": "https://www.rcsb.org/structure/1IEP",
+  "source_sha256": "577386b4b8bc58a570facba0c8a843386842caef5ed7b60106c685d0f68d4218",
+  "mode": "candidate",
+  "ligand": "STI:A:201",
+  "tool": {
+    "tool": "ProLIF",
+    "version": "2.2.3",
+    "ccd_sha256": "2829bd3174ecf9e9dff3e76c080017fe5436858aa3d65756e4078615020a728c",
+    "ligand_inchikey": "KTUFNOKKBVMGRW-UHFFFAOYSA-N",
+    "altloc": null
+  },
+  "displayed": [
+    {
+      "id": "hydrogen_bond:1",
+      "kind": "hydrogen_bond",
+      "origin": "ProLIF candidate",
+      "evidence": null,
+      "atoms": {
+        "lig": [
+          "STI:A:201/N21"
+        ],
+        "prot": [
+          "GLU:A:286/OE2"
+        ],
+        "water": []
+      },
+      "distances_A": [
+        2.995906114578247
+      ],
+      "partner": "GLU:A:286",
+      "rule": "ImplicitHBDonor",
+      "geometry": {
+        "distance": 2.995905706126277,
+        "ideal_acceptor_angle": 120.0,
+        "acceptor_atom_angles": [
+          156.65030002932818
+        ],
+        "acceptor_atom_angle_deviation": 36.65030002932818,
+        "acceptor_plane_angle": 3.525065391399873,
+        "ideal_donor_angle": 120.0,
+        "donor_atom_angles": [
+          96.09957490157355,
+          128.70566408296375
+        ],
+        "donor_atom_angle_deviation": 8.70566408296375,
+        "donor_plane_angle": 28.104313395349322,
+        "vina_hbond_potential": 0.7364588827007303
+      }
+    },
+    {
+      "id": "hydrogen_bond:2",
+      "kind": "hydrogen_bond",
+      "origin": "ProLIF candidate",
+      "evidence": null,
+      "atoms": {
+        "lig": [
+          "STI:A:201/N13"
+        ],
+        "prot": [
+          "THR:A:315/OG1"
+        ],
+        "water": []
+      },
+      "distances_A": [
+        2.883188486099243
+      ],
+      "partner": "THR:A:315",
+      "rule": "ImplicitHBDonor",
+      "geometry": {
+        "distance": 2.8831886861598237,
+        "ideal_acceptor_angle": 109.5,
+        "acceptor_atom_angles": [
+          126.94956745700233
+        ],
+        "acceptor_atom_angle_deviation": 17.44956745700233,
+        "ideal_donor_angle": 120.0,
+        "donor_atom_angles": [
+          132.792896944134,
+          99.98688901798688
+        ],
+        "donor_atom_angle_deviation": 12.792896944133986,
+        "donor_plane_angle": 24.4703688991884,
+        "vina_hbond_potential": 0.8503144584244205
+      }
+    },
+    {
+      "id": "hydrophobic_interaction:11",
+      "kind": "hydrophobic_interaction",
+      "origin": "ProLIF candidate",
+      "evidence": null,
+      "atoms": {
+        "lig": [
+          "STI:A:201/C5"
+        ],
+        "prot": [
+          "LEU:A:370/CG"
+        ],
+        "water": []
+      },
+      "distances_A": [
+        4.34808874130249
+      ],
+      "partner": "LEU:A:370",
+      "rule": "Hydrophobic",
+      "geometry": {
+        "distance": 4.3480899254730225
+      }
+    }
+  ],
+  "reopened": true
+}

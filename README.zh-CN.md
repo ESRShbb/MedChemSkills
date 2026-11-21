@@ -16,7 +16,7 @@
 | **小鼠 c-Abl · 伊马替尼** | **VHL · MZ1 · BRD4 第二溴结构域** |
 | [![小鼠 c-Abl · 伊马替尼](docs/gallery/1iep/preview.jpg)](docs/gallery/1iep/README.md) | [![VHL · MZ1 · BRD4 第二溴结构域](docs/gallery/5t35/preview.jpg)](docs/gallery/5t35/README.md) |
 
-[浏览四个实例：ATP、EGFR、Abl 和 VHL 三元复合物](docs/gallery/README.md)
+[浏览四个实例：ATP、EGFR、Abl 和 VHL 三元复合物](docs/gallery/README.md) · [配体互作图：文献氢键、自动候选与双蛋白界面](docs/gallery/contacts/README.md)
 
 ## 能帮我做什么？
 

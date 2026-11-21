@@ -16,7 +16,7 @@ AI が NMR ファイルの整理、活性データの集計、化学構造の作
 | **マウス c-Abl · イマチニブ** | **VHL · MZ1 · BRD4 第2ブロモドメイン** |
 | [![マウス c-Abl · イマチニブ](docs/gallery/1iep/preview.jpg)](docs/gallery/1iep/README.md) | [![VHL · MZ1 · BRD4 第2ブロモドメイン](docs/gallery/5t35/preview.jpg)](docs/gallery/5t35/README.md) |
 
-[全4例を見る：ATP、EGFR、Abl、VHL 三者複合体](docs/gallery/README.md)
+[全4例を見る：ATP、EGFR、Abl、VHL 三者複合体](docs/gallery/README.md) · [リガンド相互作用：文献の結合と幾何学的な候補を比較](docs/gallery/contacts/README.md)
 
 ## 何ができる？
 

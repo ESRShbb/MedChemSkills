@@ -16,7 +16,7 @@ A **skill** gives your AI assistant instructions and tools for a particular task
 | **Mouse c-Abl · imatinib** | **VHL · MZ1 · BRD4 BD2** |
 | [![Mouse c-Abl · imatinib](docs/gallery/1iep/preview.jpg)](docs/gallery/1iep/README.md) | [![VHL · MZ1 · BRD4 BD2](docs/gallery/5t35/preview.jpg)](docs/gallery/5t35/README.md) |
 
-[Browse all four examples: ATP, EGFR, Abl and the VHL ternary complex](docs/gallery/README.md)
+[Browse all four examples: ATP, EGFR, Abl and the VHL ternary complex](docs/gallery/README.md) · [Ligand interactions: literature versus geometry candidates](docs/gallery/contacts/README.md)
 
 ## What can I do with these skills?
 

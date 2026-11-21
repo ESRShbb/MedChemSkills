@@ -66,3 +66,5 @@ English: Use the PyMOL installation’s Python with `pymol2` and Pillow; run `py
 中文：使用能导入 `pymol2` 和 Pillow 的 Python，在技能目录运行 `python scripts/render.py probe`。不限定 PyMOL 版本。
 
 日本語：`pymol2` と Pillow を読み込める Python で、スキルのフォルダーから `python scripts/render.py probe` を実行してください。PyMOL のバージョンは固定しません。
+
+For optional ligand-interaction profiling, install ProLIF, RDKit and Gemmi in an analysis environment, or import a separately generated PLIP XML. PyMOL and Pillow alone suffice for drawing user-specified contacts. See [requirements, scope and reproduction](skills/pymol-figure/references/contacts.md).

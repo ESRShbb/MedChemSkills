@@ -6,3 +6,4 @@
 *.jsx text eol=lf
 *.in text eol=lf
 *.ps1 text eol=crlf
+docs/gallery/contacts/**/*.tsv text eol=lf whitespace=-blank-at-eol

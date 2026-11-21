@@ -1,6 +1,6 @@
 ---
 name: pymol-figure
-description: Create reproducible protein–ligand figures with PyMOL from PDB/mmCIF coordinates, or make scoped visual edits to existing PSE sessions. Use for cartoons, transparent surfaces, binding-site views, residue sticks and editable figure annotations. Does not perform docking, structure prediction or interaction discovery.
+description: Create reproducible protein–ligand figures with PyMOL from PDB/mmCIF coordinates, or make scoped visual edits to existing PSE sessions. Use for cartoons, transparent surfaces, binding-site views, residue sticks and editable figure annotations. Supports literature-specified contacts and geometry-based candidate profiling; does not dock or predict structures.
 ---
 
 # PyMOL Figure
@@ -12,6 +12,8 @@ Make a scientific figure whose structure, provenance and editable scene remain r
 - **New coordinate-based figure:** read [rendering.md](references/rendering.md). First run `python scripts/render.py probe` with the target interpreter. Record the actual version and probe result; do not reject installations by version number. Use `scripts/render.py` for PDB/mmCIF inputs. It supports surface/cartoon/sticks, explicit atom-pair distances, two scenes and independent ligand masks.
 - **Existing PSE, minimal change:** read [existing-session.md](references/existing-session.md). Do not pass a PSE through the new-figure renderer or rebuild a scene merely to hide atoms.
 - **Overall and local composite:** after rendering, use `scripts/compose.py` to create SVG with editable text, ellipse and leader. Structure images remain raster; 3D editing belongs in PSE and the rebuild configuration. Illustrator is optional.
+
+- **Ligand–protein interaction figure:** for labeled binding residues, measured contacts or candidate detection, read [contacts.md](references/contacts.md). Distinguish specified interactions from tool candidates. Use dictionary chemistry, audit exact atom identities and keep an editable scene and a complete table. For a ternary complex report the two receptor chains separately.
 
 ## Establish scientific identity before styling
 

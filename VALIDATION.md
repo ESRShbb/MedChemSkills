@@ -4,7 +4,7 @@ This page summarizes local observations for the original six workflows (2026-10-
 
 ## Portable checks
 
-The repository includes 57 portable script tests: NMR 22, Prism 12, characterization 5, ChemDraw/OLE 7, Illustrator 6 and PyMOL configuration 5. These exercise the functions covered by their fixtures. The figure-format skill is a method and has no script test suite.
+The repository includes 61 portable script tests: NMR 22, Prism 12, characterization 5, ChemDraw/OLE 7, Illustrator 6 and PyMOL configuration and contact mapping 9. These exercise the functions covered by their fixtures. The figure-format skill is a method and has no script test suite.
 
 Run `python -B scripts/validate.py` to repeat the package and script checks. CI does not install or run proprietary applications. Passing these tests does not certify spectra, chemical identities, statistical models or final figures.
 
@@ -34,3 +34,7 @@ The capability probe also passed on Incentive PyMOL 3.1.4.1; the full example wa
 Choose one representative input for the operation you actually need. Record the installed application/interface, preserve the source, run on a working copy and inspect the saved/reopened native result plus its export. Record technical operation, visual quality and scientific review separately. Expand only after the representative task works.
 
 Cross-machine testing is pending. Do not describe these skills as fully automatic NMR processing, universally portable native drivers or validated unattended curve-fitting software.
+
+## Ligand contact mode (2026-11-21, local)
+
+Verified three single-model deposited PDB files with ProLIF 2.2.3, CCD chemical graphs and full InChIKeys. Four PyMOL scenes were rendered, saved and reopened: EGFR specified and candidate, Abl candidate, and VHL–MZ1–BRD4 candidate. [Comparison, counts and limitations](docs/gallery/contacts/README.md). Four portable contact checks exercise identity/role mapping, positional mismatch, wrong ligand chemistry and ambiguous ligand or chain selection. Automatic cation–pi detection had no positive example in these three structures. Native experiments do not certify arbitrary chemical inputs, water-bridge assignment, or cross-platform operation.

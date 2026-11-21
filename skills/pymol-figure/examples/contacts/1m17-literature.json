@@ -1,0 +1,24 @@
+{
+  "source": "https://www.rcsb.org/structure/1M17",
+  "source_sha256": "5b020cd186307d657de80611793554b074f6936a3443d33f81d9b1a58004962e",
+  "ligand": "AQ4:A:999",
+  "chains": [
+    "A"
+  ],
+  "contacts": [
+    {
+      "id": "hinge",
+      "kind": "hydrogen_bond",
+      "origin": "literature",
+      "evidence": "Stamos et al., doi:10.1074/jbc.M207135200; verified against the reproduced original panel in Roskoski 2004 Fig. 5, doi:10.1016/j.bbrc.2004.04.150. Quinazoline position N1 corresponds to deposited atom AQ4 N2.",
+      "lig": [
+        2536
+      ],
+      "prot": [
+        753
+      ],
+      "water": []
+    }
+  ],
+  "distance_labels": true
+}

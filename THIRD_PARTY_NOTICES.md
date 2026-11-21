@@ -9,3 +9,5 @@ Some optional Windows helpers import `pywin32`, which must be installed separate
 Supply only input data and artwork you have permission to use. No private research datasets or licensed native examples are included.
 
 PyMOL and Pillow are optional external dependencies, not bundled or relicensed. The example references RCSB PDB entry 1ATP; download the coordinates separately and cite the entry and its primary publication when using its structural findings.
+
+The optional contact workflow calls user-installed ProLIF, RDKit and Gemmi, or reads reports from separately installed PLIP/Open Babel. Their code and binaries are not bundled. The ligand examples reference the RCSB PDB entries 1M17, 1IEP and 5T35 and their Chemical Component Dictionary entries AQ4, STI and 759. Cite the original structures and the profiling tool when using the results.

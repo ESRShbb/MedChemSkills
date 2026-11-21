@@ -1,0 +1,9 @@
+candidate	partner	mapped	ligand atoms	protein atoms	water	rule	reported geometry	reason
+hydrophobic_interaction:1	ASP:A:831	False				Hydrophobic	"{""distance"": 4.496030916263811}"	Alternate location or hydrogen: review manually
+hydrophobic_interaction:2	LEU:A:764	True	AQ4:A:999/C2	LEU:A:764/CB		Hydrophobic	"{""distance"": 4.423690879797095}"	
+hydrophobic_interaction:3	LYS:A:721	True	AQ4:A:999/C2	LYS:A:721/CB		Hydrophobic	"{""distance"": 3.837541400428147}"	
+hydrophobic_interaction:4	LYS:A:721	True	AQ4:A:999/C2	LYS:A:721/CD		Hydrophobic	"{""distance"": 3.8550186769975587}"	
+hydrophobic_interaction:5	LYS:A:721	True	AQ4:A:999/C3	LYS:A:721/CB		Hydrophobic	"{""distance"": 4.327241153437142}"	
+hydrophobic_interaction:6	LYS:A:721	True	AQ4:A:999/C3	LYS:A:721/CD		Hydrophobic	"{""distance"": 3.835202862952623}"	
+hydrophobic_interaction:7	LYS:A:721	True	AQ4:A:999/C21	LYS:A:721/CD		Hydrophobic	"{""distance"": 4.457513320226875}"	
+hydrophobic_interaction:8	LYS:A:721	True	AQ4:A:999/C22	LYS:A:721/CD		Hydrophobic	"{""distance"": 3.7350536810064736}"	

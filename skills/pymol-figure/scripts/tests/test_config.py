@@ -18,7 +18,7 @@ class ConfigTests(unittest.TestCase):
         self.options = {'input': 'input.cif', 'provenance': {'source': 'synthetic fixture', 'type': 'other'}}
 
     def test_input_relative_to_config(self):
-        self.assertEqual(resolve_input(self.config, self.options), self.source)
+        self.assertTrue(resolve_input(self.config, self.options).samefile(self.source))
 
     def test_missing_source(self):
         self.source.unlink()

@@ -1,4 +1,4 @@
 interface:
   display_name: "PyMOL Figure"
-  short_description: "Reproducible protein–ligand figures and scoped PSE edits"
+  short_description: "Protein–ligand figures, labeled contacts and candidate profiling"
   default_prompt: "Use $pymol-figure to create a coordinate-preserving protein–ligand figure with an editable PyMOL scene and verified exports."

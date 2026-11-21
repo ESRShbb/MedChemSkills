@@ -1,0 +1,19 @@
+{
+  "source": "https://www.rcsb.org/structure/1IEP",
+  "source_sha256": "577386b4b8bc58a570facba0c8a843386842caef5ed7b60106c685d0f68d4218",
+  "ligand": "STI:A:201",
+  "chains": [
+    "A"
+  ],
+  "show": [
+    "hydrogen_bond:1",
+    "hydrogen_bond:2",
+    "hydrophobic_interaction:11"
+  ],
+  "label_offsets": {
+    "LEU:A:370": [
+      -3,
+      -2.8
+    ]
+  }
+}

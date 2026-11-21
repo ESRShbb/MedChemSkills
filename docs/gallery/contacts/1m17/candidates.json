@@ -1,0 +1,224 @@
+{
+  "tool": "ProLIF",
+  "version": "2.2.3",
+  "rdkit": "2026.09.2",
+  "source_sha256": "5b020cd186307d657de80611793554b074f6936a3443d33f81d9b1a58004962e",
+  "ccd_sha256": "6d1f5f2a0d4bb67a73fac1e44e8a1dc117a441e4a66f2820a68c53499aa034b0",
+  "ligand_inchikey": "AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+  "chemistry_checked": true,
+  "altloc": "A",
+  "ligand": "AQ4:A:999",
+  "chains": [
+    "A"
+  ],
+  "rows": [
+    {
+      "id": "hydrophobic_interaction:1",
+      "kind": "hydrophobic_interaction",
+      "partner": "ASP:A:831",
+      "lig": [
+        2540
+      ],
+      "prot": [
+        1271
+      ],
+      "water": [],
+      "origin": "ProLIF candidate",
+      "geometry": {
+        "distance": 4.496030916263811
+      },
+      "rule": "Hydrophobic",
+      "mapped": false,
+      "reason": "Alternate location or hydrogen: review manually"
+    },
+    {
+      "id": "hydrophobic_interaction:2",
+      "kind": "hydrophobic_interaction",
+      "partner": "LEU:A:764",
+      "lig": [
+        2514
+      ],
+      "prot": [
+        717
+      ],
+      "water": [],
+      "origin": "ProLIF candidate",
+      "geometry": {
+        "distance": 4.423690879797095
+      },
+      "rule": "Hydrophobic",
+      "mapped": true,
+      "atoms": {
+        "lig": [
+          "AQ4:A:999/C2"
+        ],
+        "prot": [
+          "LEU:A:764/CB"
+        ],
+        "water": []
+      }
+    },
+    {
+      "id": "hydrophobic_interaction:3",
+      "kind": "hydrophobic_interaction",
+      "partner": "LYS:A:721",
+      "lig": [
+        2514
+      ],
+      "prot": [
+        382
+      ],
+      "water": [],
+      "origin": "ProLIF candidate",
+      "geometry": {
+        "distance": 3.837541400428147
+      },
+      "rule": "Hydrophobic",
+      "mapped": true,
+      "atoms": {
+        "lig": [
+          "AQ4:A:999/C2"
+        ],
+        "prot": [
+          "LYS:A:721/CB"
+        ],
+        "water": []
+      }
+    },
+    {
+      "id": "hydrophobic_interaction:4",
+      "kind": "hydrophobic_interaction",
+      "partner": "LYS:A:721",
+      "lig": [
+        2514
+      ],
+      "prot": [
+        384
+      ],
+      "water": [],
+      "origin": "ProLIF candidate",
+      "geometry": {
+        "distance": 3.8550186769975587
+      },
+      "rule": "Hydrophobic",
+      "mapped": true,
+      "atoms": {
+        "lig": [
+          "AQ4:A:999/C2"
+        ],
+        "prot": [
+          "LYS:A:721/CD"
+        ],
+        "water": []
+      }
+    },
+    {
+      "id": "hydrophobic_interaction:5",
+      "kind": "hydrophobic_interaction",
+      "partner": "LYS:A:721",
+      "lig": [
+        2515
+      ],
+      "prot": [
+        382
+      ],
+      "water": [],
+      "origin": "ProLIF candidate",
+      "geometry": {
+        "distance": 4.327241153437142
+      },
+      "rule": "Hydrophobic",
+      "mapped": true,
+      "atoms": {
+        "lig": [
+          "AQ4:A:999/C3"
+        ],
+        "prot": [
+          "LYS:A:721/CB"
+        ],
+        "water": []
+      }
+    },
+    {
+      "id": "hydrophobic_interaction:6",
+      "kind": "hydrophobic_interaction",
+      "partner": "LYS:A:721",
+      "lig": [
+        2515
+      ],
+      "prot": [
+        384
+      ],
+      "water": [],
+      "origin": "ProLIF candidate",
+      "geometry": {
+        "distance": 3.835202862952623
+      },
+      "rule": "Hydrophobic",
+      "mapped": true,
+      "atoms": {
+        "lig": [
+          "AQ4:A:999/C3"
+        ],
+        "prot": [
+          "LYS:A:721/CD"
+        ],
+        "water": []
+      }
+    },
+    {
+      "id": "hydrophobic_interaction:7",
+      "kind": "hydrophobic_interaction",
+      "partner": "LYS:A:721",
+      "lig": [
+        2540
+      ],
+      "prot": [
+        384
+      ],
+      "water": [],
+      "origin": "ProLIF candidate",
+      "geometry": {
+        "distance": 4.457513320226875
+      },
+      "rule": "Hydrophobic",
+      "mapped": true,
+      "atoms": {
+        "lig": [
+          "AQ4:A:999/C21"
+        ],
+        "prot": [
+          "LYS:A:721/CD"
+        ],
+        "water": []
+      }
+    },
+    {
+      "id": "hydrophobic_interaction:8",
+      "kind": "hydrophobic_interaction",
+      "partner": "LYS:A:721",
+      "lig": [
+        2541
+      ],
+      "prot": [
+        384
+      ],
+      "water": [],
+      "origin": "ProLIF candidate",
+      "geometry": {
+        "distance": 3.7350536810064736
+      },
+      "rule": "Hydrophobic",
+      "mapped": true,
+      "atoms": {
+        "lig": [
+          "AQ4:A:999/C22"
+        ],
+        "prot": [
+          "LYS:A:721/CD"
+        ],
+        "water": []
+      }
+    }
+  ]
+}
