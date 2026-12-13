@@ -1,0 +1,6 @@
+interface:
+  display_name: "Spectrum Atlas"
+  short_description: "Assemble and check Word atlases from reviewed spectra"
+  default_prompt: "Use $spectrum-atlas to build a Word atlas and check the captions against my manifest."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,129 @@
+{
+  "journals": [
+    {
+      "name": "Science",
+      "aliases": [
+        "science",
+        "science magazine"
+      ],
+      "issn": [
+        "0036-8075",
+        "1095-9203"
+      ],
+      "publisher": "American Association for the Advancement of Science"
+    },
+    {
+      "name": "Nature",
+      "aliases": [
+        "nature",
+        "nature main journal"
+      ],
+      "issn": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "publisher": "Springer Nature"
+    },
+    {
+      "name": "Cell",
+      "aliases": [
+        "cell",
+        "cell main journal"
+      ],
+      "issn": [
+        "0092-8674",
+        "1097-4172"
+      ],
+      "publisher": "Cell Press"
+    },
+    {
+      "name": "Nature Chemistry",
+      "aliases": [
+        "nature chemistry",
+        "nat chem"
+      ],
+      "issn": [
+        "1755-4330",
+        "1755-4349"
+      ],
+      "publisher": "Springer Nature"
+    },
+    {
+      "name": "Nature Medicine",
+      "aliases": [
+        "nature medicine",
+        "nat med"
+      ],
+      "issn": [
+        "1078-8956",
+        "1546-170X"
+      ],
+      "publisher": "Springer Nature"
+    },
+    {
+      "name": "Nature Chemical Biology",
+      "aliases": [
+        "nature chemical biology",
+        "nat chem biol"
+      ],
+      "issn": [
+        "1552-4450",
+        "1552-4469"
+      ],
+      "publisher": "Springer Nature"
+    },
+    {
+      "name": "Journal of Medicinal Chemistry",
+      "aliases": [
+        "jmc"
+      ],
+      "issn": [
+        "0022-2623",
+        "1520-4804"
+      ],
+      "publisher": "ACS"
+    },
+    {
+      "name": "European Journal of Medicinal Chemistry",
+      "aliases": [
+        "ejmc"
+      ],
+      "issn": [
+        "0223-5234"
+      ],
+      "publisher": "Elsevier"
+    },
+    {
+      "name": "ACS Medicinal Chemistry Letters",
+      "aliases": [
+        "acs med chem lett"
+      ],
+      "issn": [
+        "1948-5875"
+      ],
+      "publisher": "ACS"
+    },
+    {
+      "name": "Journal of Natural Products",
+      "aliases": [
+        "j nat prod"
+      ],
+      "issn": [
+        "0163-3864",
+        "1520-6025"
+      ],
+      "publisher": "ACS"
+    },
+    {
+      "name": "Chemical Science",
+      "aliases": [
+        "chem sci"
+      ],
+      "issn": [
+        "2041-6539",
+        "2041-6520"
+      ],
+      "publisher": "RSC"
+    }
+  ]
+}

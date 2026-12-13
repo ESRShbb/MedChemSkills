@@ -4,7 +4,9 @@
 
 English | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
-Organize NMR files, summarize activity data, draw chemical structures and prepare scientific figures with your AI assistant.
+Screen journal articles, assemble spectrum atlases, analyze activity data and prepare chemical structures and research figures.
+
+Try the [journal club example](docs/examples/journal-review.md) or [build a two-page spectrum atlas](docs/examples/README.md).
 
 A **skill** gives your AI assistant instructions and tools for a particular task. Install it, then ask for what you need in everyday language.
 
@@ -22,6 +24,8 @@ A **skill** gives your AI assistant instructions and tools for a particular task
 
 | Skill | What it helps with |
 | --- | --- |
+| [Journal seminar](skills/medchem-journal-seminar/SKILL.md) | Screen papers by date and research interest, then trace a full-text review to the figures and tables. |
+| [Spectrum atlas](skills/spectrum-atlas/SKILL.md) | Turn reviewed images into a Word atlas and check page order, captions, duplicates and cropping. |
 | [NMR data](skills/nmr-processing/SKILL.md) | Find NMR files, export Mnova spectra and assist with processing and review. |
 | [IC50 data](skills/prism-ic50-analysis/SKILL.md) | Extract Prism data, organize existing fit results and summarize reviewed IC50 values. |
 | [Compound characterization](skills/characterization-curation/SKILL.md) | Organize NMR, IR, HRMS and HPLC information, with sources and missing items. |
@@ -48,6 +52,8 @@ You can also ask for just one skill, such as NMR. For manual installation, see t
 
 Tell the AI where your files are and what you want:
 
+- Screen a week of JMC articles for binding selectivity and give me a reading list.
+- Build a Word atlas from these spectra, one per page. Flag duplicates.
 - “Export the proton and carbon spectra in this Mnova file as images.”
 - “Organize the IC50 results in this Prism file.”
 - “Put these compounds' characterization data in a table and flag anything missing.”

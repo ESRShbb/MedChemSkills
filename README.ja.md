@@ -4,7 +4,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | 日本語
 
-AI が NMR ファイルの整理、活性データの集計、化学構造の作図、研究用図版の作成を支援します。
+AI が論文の選別、スペクトル集の作成、NMR・活性データの整理、化学構造や研究用図版の作成を支援します。
+
+[JMC 論文の読解例](docs/examples/journal-review.md)と[模擬データで作るスペクトル集](docs/examples/README.md)をご覧ください。
 
 **スキル（skill）**は、AI に渡す作業手順と道具のセットです。インストールしたら、普段の言葉で作業を頼めます。
 
@@ -22,6 +24,8 @@ AI が NMR ファイルの整理、活性データの集計、化学構造の作
 
 | スキル | 用途 |
 | --- | --- |
+| [論文セミナー](skills/medchem-journal-seminar/SKILL.md) | 期間と研究テーマで論文を選び、図表を確認して輪読会の資料をまとめます。 |
+| [スペクトル集](skills/spectrum-atlas/SKILL.md) | 確認済みの画像を Word に配置し、見出し、順序、重複、切り抜きを点検します。 |
 | [NMR データの整理](skills/nmr-processing/SKILL.md) | NMR ファイルの検索、Mnova スペクトルの書き出し、処理や確認の補助。 |
 | [IC50 データの整理](skills/prism-ic50-analysis/SKILL.md) | Prism データの抽出、既存のフィッティング結果の整理、確認済み IC50 値の集計。 |
 | [化合物の特性評価データの整理](skills/characterization-curation/SKILL.md) | NMR・IR・HRMS・HPLC の情報をまとめ、出典と不足項目を整理。 |
@@ -48,6 +52,8 @@ https://github.com/ESRShbb/MedChemSkills
 
 ファイルの場所を伝えて、普段の言葉で頼みます。
 
+- JMC の一週間分の論文から結合選択性を扱ったものを選んで。
+- このスペクトルを化合物順に Word に並べて、重複を教えて。
 - 「この Mnova ファイルのプロトンと炭素のスペクトルを画像にして。」
 - 「この Prism ファイルの IC50 の結果をまとめて。」
 - 「これらの化合物の特性評価データを表にして、足りない項目を教えて。」

@@ -4,7 +4,9 @@
 
 [English](README.md) | 简体中文 | [日本語](README.ja.md)
 
-让 AI 帮你整理核磁、汇总活性数据、绘制化学结构和制作科研图片。
+让 AI 帮你筛选期刊文献、制作谱图册、整理核磁与活性数据、绘制化学结构和科研图片。
+
+查看 [JMC 文献精读示例](docs/examples/journal-review.md)，或[用模拟谱图制作两页谱图册](docs/examples/README.md)。
 
 **技能（skill）**可以理解为给 AI 准备好的操作方法和工具。安装后，直接告诉 AI 你想做什么。
 
@@ -22,6 +24,8 @@
 
 | 技能 | 用途 |
 | --- | --- |
+| [药化期刊研读](skills/medchem-journal-seminar/SKILL.md) | 按时间和研究兴趣筛选论文，核对全文图表，整理组会材料。 |
+| [谱图册制作与检查](skills/spectrum-atlas/SKILL.md) | 将核实过的谱图编成 Word 图册，检查题注、页序、重复图片和裁切。 |
 | [核磁数据整理](skills/nmr-processing/SKILL.md) | 查找核磁文件，导出 Mnova 谱图，辅助处理与核对。 |
 | [IC50 数据整理](skills/prism-ic50-analysis/SKILL.md) | 提取 Prism 数据，整理已有拟合结果，汇总经过核对的 IC50 数值。 |
 | [化合物表征整理](skills/characterization-curation/SKILL.md) | 汇总 NMR、IR、HRMS、HPLC 信息，标明来源和缺项。 |
@@ -48,6 +52,8 @@ https://github.com/ESRShbb/MedChemSkills
 
 把文件的位置告诉 AI，再像平时一样提出要求：
 
+- 筛选一周内 JMC 发表的论文，按结合选择性这一主题列出阅读清单。
+- 把这些谱图按化合物编号排入 Word，每页一张，标出重复图。
 - “把这个 Mnova 文件里的氢谱和碳谱导出成图片。”
 - “帮我整理这个 Prism 文件里的 IC50 结果。”
 - “把这些化合物的表征数据整理成一张表，标出缺什么。”

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Journal Seminar"
+  short_description: "Screen journal records and review full-text evidence"
+  default_prompt: "Use $medchem-journal-seminar to screen a journal by date and prepare a reading list."
+policy:
+  allow_implicit_invocation: true

@@ -68,3 +68,18 @@ English: Use the PyMOL installation’s Python with `pymol2` and Pillow; run `py
 日本語：`pymol2` と Pillow を読み込める Python で、スキルのフォルダーから `python scripts/render.py probe` を実行してください。PyMOL のバージョンは固定しません。
 
 For optional ligand-interaction profiling, install ProLIF, RDKit and Gemmi in an analysis environment, or import a separately generated PLIP XML. PyMOL and Pillow alone suffice for drawing user-specified contacts. See [requirements, scope and reproduction](skills/pymol-figure/references/contacts.md).
+
+## Journal Seminar and Spectrum Atlas
+
+Use an isolated Python environment. From the repository root install only the features you need.
+
+```sh
+python -m pip install -r skills/spectrum-atlas/requirements.txt
+python -m pip install -r skills/medchem-journal-seminar/requirements-office.txt
+```
+
+Journal screening uses the Python standard library. Network discovery needs access to Crossref or Europe PMC. The second command enables optional Office drafts. The atlas needs Pillow and NumPy. Its rendered checks use pypdfium2 and a PDF exported in a local office application. See the [worked examples](docs/examples/README.md).
+
+期刊筛选只需 Python 标准库，联网检索需要访问 Crossref 或 Europe PMC。上面第一条命令安装谱图册和 PDF 检查依赖，第二条安装组会 Office 导出依赖。使用本机办公软件将谱图册导出为 PDF，再进行逐页检查。详见[示例](docs/examples/README.md)。
+
+文献の選別には Python 標準ライブラリを使います。オンライン検索には Crossref または Europe PMC への接続が必要です。上の最初のコマンドはスペクトル集と PDF 検査用、次のコマンドは Office 出力用です。文書を PDF に書き出してから各ページを確認します。[実行例](docs/examples/README.md)もご覧ください。

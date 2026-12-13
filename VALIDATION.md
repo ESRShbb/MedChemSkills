@@ -1,12 +1,12 @@
 # Validation scope
 
-This page summarizes local observations for the original six workflows (2026-10-15) and the PyMOL addition (2026-11-20). Results apply to the operations and installations described below.
+This page summarizes local observations for the original six workflows (2026-10-15) and the additions of PyMOL, Journal Seminar and Spectrum Atlas. Results apply to the operations and installations described below.
 
 ## Portable checks
 
-The repository includes 61 portable script tests: NMR 22, Prism 12, characterization 5, ChemDraw/OLE 7, Illustrator 6 and PyMOL configuration and contact mapping 9. These exercise the functions covered by their fixtures. The figure-format skill is a method and has no script test suite.
+The original seven workflows include 61 portable script tests: NMR 22, Prism 12, characterization 5, ChemDraw/OLE 7, Illustrator 6 and PyMOL configuration and contact mapping 9. These exercise the functions covered by their fixtures. The figure-format skill is a method and has no script test suite.
 
-Run `python -B scripts/validate.py` to repeat the package and script checks. CI does not install or run proprietary applications. Passing these tests does not certify spectra, chemical identities, statistical models or final figures.
+Install the [test dependencies](DEVELOPMENT.md) and run `python -B scripts/validate.py` to repeat the package and script checks. CI does not install or run proprietary applications. Passing these tests does not certify spectra, chemical identities, statistical models or final figures.
 
 ## Local native and agent observations
 
@@ -38,3 +38,10 @@ Cross-machine testing is pending. Do not describe these skills as fully automati
 ## Ligand contact mode (2026-11-21, local)
 
 Verified three single-model deposited PDB files with ProLIF 2.2.3, CCD chemical graphs and full InChIKeys. Four PyMOL scenes were rendered, saved and reopened: EGFR specified and candidate, Abl candidate, and VHL–MZ1–BRD4 candidate. [Comparison, counts and limitations](docs/gallery/contacts/README.md). Four portable contact checks exercise identity/role mapping, positional mismatch, wrong ligand chemistry and ambiguous ligand or chain selection. Automatic cation–pi detection had no positive example in these three structures. Native experiments do not certify arbitrary chemical inputs, water-bridge assignment, or cross-platform operation.
+
+## Journal Seminar and Spectrum Atlas (v0.2.0)
+
+The nine-skill package has 129 portable tests, including 25 for journal screening and export logic and 43 for spectrum assembly and checks. The new tests cover record loss, incompatible priorities, source recovery, ambiguous PDF names, missing evidence, image substitution, blank pages, isolated headers, duplicate images, custom styles and record exclusion from SI. See [examples and reproduction](docs/examples/README.md).
+
+- Journal Seminar. A live Crossref query for JMC on 2015-09-14 returned four records. Europe PMC supplied abstracts and PMIDs, including one successful retry. This exercise did not certify publisher coverage. A separate one-article review used the public paper and supplementary material. The Word, PowerPoint and Excel exports reopened in the respective Windows applications. The summary page and four slides were inspected and the DOI checked in the workbook. The file checks cannot verify interpretation or the completeness of an arbitrary review.
+- Spectrum Atlas. Two simulated traces produced two Word pages. After native Word PDF export, both pages passed the structural and layout checks and were inspected visually. This tests document assembly, not spectral assignment. Cropping does not remove embedded data. Synthetic tests run without Office. Native application results are specific to one Windows installation.

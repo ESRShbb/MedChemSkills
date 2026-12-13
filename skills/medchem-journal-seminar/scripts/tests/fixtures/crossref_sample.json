@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "DOI": "10.1000/MG.001",
+      "title": ["A non-degrading molecular glue rewires a transcriptional complex"],
+      "author": [{"given": "A", "family": "Chemist"}],
+      "type": "journal-article",
+      "published-online": {"date-parts": [[2025, 2, 3]]},
+      "container-title": ["Science"],
+      "ISSN": ["0036-8075"],
+      "abstract": "<jats:p>A defined small molecule induces proximity without target degradation.</jats:p>",
+      "URL": "https://doi.org/10.1000/mg.001"
+    },
+    {
+      "DOI": "https://doi.org/10.1000/MG.001",
+      "title": ["A non-degrading molecular glue rewires a transcriptional complex"],
+      "author": [{"given": "A", "family": "Chemist"}],
+      "type": "journal-article",
+      "published-print": {"date-parts": [[2025, 3, 1]]},
+      "container-title": ["Science"],
+      "ISSN": ["1095-9203"],
+      "URL": "https://doi.org/10.1000/mg.001"
+    },
+    {
+      "DOI": "10.1000/SYN.002",
+      "title": ["Total synthesis of a complex marine alkaloid"],
+      "author": [{"given": "B", "family": "Synthetic"}],
+      "type": "journal-article",
+      "published-online": {"date-parts": [[2025, 4, 10]]},
+      "container-title": ["Science"],
+      "ISSN": ["0036-8075"],
+      "abstract": "A concise catalytic total synthesis is reported.",
+      "URL": "https://doi.org/10.1000/syn.002"
+    },
+    {
+      "DOI": "10.1000/OLD.003",
+      "title": ["An out-of-window chemical biology paper"],
+      "author": [{"given": "C", "family": "Biologist"}],
+      "type": "journal-article",
+      "published-online": {"date-parts": [[2024, 12, 31]]},
+      "container-title": ["Science"],
+      "ISSN": ["0036-8075"],
+      "abstract": "A chemical probe is described.",
+      "URL": "https://doi.org/10.1000/old.003"
+    }
+  ]
+}
