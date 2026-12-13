@@ -1,0 +1,12 @@
+{
+  "cores": {
+    "demo": "NC(=O)c1ccc(O[*:1])c([*:2])c1"
+  },
+  "mode": "retrospective",
+  "sequence": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ]
+}

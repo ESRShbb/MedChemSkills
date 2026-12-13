@@ -1,0 +1,4 @@
+interface:
+  display_name: "Medicinal Chemistry SAR"
+  short_description: "Explore matched structures, activity and exceptions"
+  default_prompt: "Use $medchem-sar-analysis to explore my measured series, show the matched changes and counterexamples, and propose the next comparison."

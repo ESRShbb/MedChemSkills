@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>SAR explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f5;color:#173337;font:15px/1.45 system-ui}
+main{max-width:1320px;margin:auto;padding:0 3.5% 36px}header{background:#103c40;color:white;padding:24px 0 16px}
+header main{padding-bottom:0}h1{font:normal 32px Georgia;margin:0 0 10px}small{font:600 12px system-ui;letter-spacing:1.3px;text-transform:uppercase;color:#467174}
+header small{color:#a5e6cf}#summary{color:#deeeec}nav,.filters,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav{margin:20px 0 14px}button,select,input{padding:9px 12px;border:1px solid #ccdcda;background:#fff;color:#173337;border-radius:6px;font:inherit;cursor:pointer;max-width:100%}
+button.active{background:#116861;color:white;border-color:#116861}input{cursor:text;flex:1;min-width:150px}
+.cards{display:grid;grid-template-columns:1fr .84fr 1fr;margin:16px 0;border-radius:12px;background:white;overflow:hidden;border:1px solid #d5e2e0}
+article,aside{padding:16px;text-align:center;overflow-wrap:anywhere}article img{display:block;width:100%;height:190px;object-fit:contain}
+aside{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#e1f1ed;gap:9px}b{font-size:19px}
+.metric{color:#0b6159;font:normal 34px Georgia}.note{color:#6a5025;background:#fff5da;border-radius:5px;padding:8px 12px;font-size:14px}
+#grid{overflow:auto;border-radius:9px;max-height:56vh;background:white;margin:14px 0;border:1px solid #d5e2e0}
+table{border-collapse:separate;border-spacing:0;width:100%;text-align:left;font-variant-numeric:tabular-nums}
+th{background:#e2eceb;position:sticky;top:0;color:#365c5f}td,th{padding:10px 13px;border-bottom:1px solid #e0e9e8;white-space:nowrap}
+tr.chosen{background:#d8f0e9}tr[data-index]{cursor:pointer}tr[data-index]:hover{background:#eaf6f4}
+.row{justify-content:space-between}p{margin:10px 0}#more{min-width:140px}.sub{color:#42696d;font-size:14px}
+@media(max-width:760px){.cards{grid-template-columns:1fr}article img{height:143px}article,aside{padding:10px}nav{gap:4px}button{font-size:14px}h1{font-size:27px}}
+</style></head><body>
+<header><main><small id="mode"></small><h1>Structure–activity explorer</h1><div id="summary"></div></main></header>
+<main><nav id="tabs"></nav><div class="filters"><select id="panel" aria-label="Assay"></select><select id="site" aria-label="Site"></select>
+<select id="compound" aria-label="Exact compound"></select><input type="search" id="q" placeholder="Filter by ID, fragment or text" aria-label="Filter">
+<select id="sort" aria-label="Sort"><option>Input order</option><option>Largest |Δ|</option><option>Highest similarity</option></select></div>
+<div id="compare"></div><div class="row"><b id="count"></b><span id="hint" class="sub"></span></div><div id="grid"></div>
+<button id="prev">Previous</button> <button id="next">Next</button>
+<p class="sub">Δp = log₁₀(A/B) for concentrations. Linear differences use B − A. A positive score need not be desirable. Review conditions, ambiguous sites and repeat spread. All data stay in this file.</p></main>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), {data:d,pics,pairs,standard}=JSON.parse($("payload").textContent);
+const el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e};
+const fmt=v=>typeof v==="number"?Number(v.toPrecision(4)).toString():v==null?"":typeof v==="object"?JSON.stringify(v):String(v);
+$("mode").textContent="MedChemSkills  /  "+d.meta.mode;
+$("summary").textContent=[d.meta.eligible_structures+" structures",d.Panels.length+(d.Panels.length===1?" panel":" panels"),d.Pairs.length+" matched effects",d.Review.length+" review items"].join("    ·    ");
+const primary=["Pairs","Trends","Reversals","Cliffs","Cycles","Gaps","History","Review"];
+let tab=d.Pairs.length?"Pairs":"Structures",page=0,chosen=0;
+function option(s,v,t){const o=el("option",t);o.value=v;$(s).append(o)}
+option("panel","","All panels");
+for(const p of d.Panels)option("panel",p.panel,[p.panel,p.target,p.assay,p.endpoint,p.time,p.dose].filter(Boolean).join(" · "));
+option("compound","","All compounds");for(const row of d.Structures)option("compound",row.id,row.id);
+option("site","","All sites");for(const s of new Set(d.Pairs.map(r=>r.site)))option("site",s,s);
+for(const t of primary){const b=el("button",t+"  "+d[t].length);b.onclick=()=>openTable(t);b.id="tab"+t;$("tabs").append(b)}
+const more=el("select");more.id="more";more.setAttribute("aria-label","Other tables");$("tabs").append(more);option("more","","Other tables");
+for(const t of Object.keys(d))if(t!=="meta"&&!primary.includes(t))option("more",t,t);
+more.onchange=()=>{if(more.value)openTable(more.value)};
+function openTable(t){tab=t;$("compound").value="";$("q").value="";$("panel").value="";$("site").value="";$("sort").selectedIndex=0;reset()}
+function reset(){page=chosen=0;render()}
+for(const id of ["sort","q","panel","site","compound"])$(id).oninput=reset;
+function card(i,r){
+ const wrap=$("compare");wrap.replaceChildren();
+ if(!r)return;
+ if(tab==="Structures"&&Object.hasOwn(standard,r.id)){
+ const img=el("img");img.src="data:image/png;base64,"+pics[standard[r.id]];img.style.maxWidth="100%";img.alt=r.id;wrap.append(img);return}
+ if(tab!=="Pairs")return;
+ const box=el("div",null,"cards");
+ for(const [j,k] of ["a","b"].entries()){
+ const side=el("article"),img=el("img");img.src="data:image/png;base64,"+pics[pairs[i][j]];img.alt=r[k];
+ side.append(el("b",r[k]),img,el("b",r.relation_a&&r["relation_"+k]+" "+fmt(r["value_"+k])+" "+r.unit),el("div","Record "+r["rows_"+k],"sub"));box.append(side);
+ if(!j){
+ const mid=el("aside"),p=d.Panels.find(x=>x.panel===r.panel);
+ mid.append(el("small",[r.panel,p.target,r.endpoint,r.site].filter(Boolean).join("  /  ")),el("b",r.before+" → "+r.after),
+ el("div",r.fold?fmt(r.fold)+"×":r.delta!=null?fmt(r.delta)+" "+r.metric:r.effect,"metric"),
+ el("div",r.fold?"Δp "+fmt(r.delta)+"  ·  "+r.effect:r.method),el("div","ΔcLogP "+fmt(r.delta_cLogP)+"  ·  ΔTPSA "+fmt(r.delta_TPSA),"sub"));
+ if(r.assessment)mid.append(el("b",r.assessment+" · "+r.role));
+ box.append(mid)}
+ }
+ wrap.append(box);
+ const note=[r.condition_note,r.review,r.uncertainty].filter(Boolean).join(" · ");if(note)wrap.append(el("p",note,"note"));
+}
+function render(){
+ for(const t of primary)$("tab"+t).className=t===tab?"active":"";
+ more.value=primary.includes(tab)?"":tab;
+ const list=d[tab],keys=[...new Set(list.flatMap(Object.keys))],q=$("q").value.trim().toLowerCase();
+ $("panel").disabled=!keys.includes("panel");$("site").disabled=!keys.includes("site");
+ const ids=["a","b","id","base","ab"].filter(k=>keys.includes(k));$("compound").disabled=!ids.length;
+ const rows=list.map((r,i)=>[i,r]).filter(([i,r])=>(!$("compound").value||ids.some(k=>r[k]===$("compound").value))&&(!$("panel").value||r.panel===$("panel").value)&&(!$("site").value||r.site===$("site").value)&&(!q||Object.values(r).some(v=>fmt(v).toLowerCase().includes(q))));
+ const order=$("sort").selectedIndex;
+ if(order)rows.sort((a,b)=>{const score=r=>order===1?Math.abs(r.delta??r.residual??r.median_delta??0):r.similarity||0;return score(b[1])-score(a[1])});
+ const start=page*100;
+ $("prev").disabled=!page;$("next").disabled=start+100>=rows.length;
+ $("count").textContent=tab+"  ·  "+(rows.length?(start+1)+"–"+Math.min(start+100,rows.length)+" of "+rows.length:"0");
+ $("hint").textContent=tab==="Pairs"?"Select a row to compare structures. Gold marks mapped atoms when available.":tab==="Structures"?"Select a row to view the structure.":"Full dataset except for focused Pairs, Trends, Reversals and Unpaired.";
+ const cols=tab==="Pairs"?[...new Set(["a","b","panel","site","before","after","delta","fold","effect","similarity",...keys])]:keys;
+ const table=el("table"),head=table.createTHead().insertRow();
+ for(const k of cols)head.append(el("th",k));
+ const body=table.createTBody();
+ for(const [j,[i,r]] of rows.slice(start,start+100).entries()){
+ const tr=body.insertRow();
+ if(["Pairs","Structures"].includes(tab)){
+ tr.dataset.index=i;tr.tabIndex=0;if(j===chosen)tr.className="chosen";
+ tr.onclick=()=>{chosen=j;for(const row of body.rows)row.className="";tr.className="chosen";card(i,r)};
+ tr.onkeydown=e=>{if(e.key==="Enter")tr.click()}}
+ for(const k of cols)tr.insertCell().textContent=fmt(r[k]);
+ }
+ $("grid").replaceChildren(rows.length?table:el("p","No entries for this selection."));
+ card(...(rows[start+chosen]||[]));
+}
+$("prev").onclick=()=>{page--;chosen=0;render()};$("next").onclick=()=>{page++;chosen=0;render()};render();
+</script></body></html>

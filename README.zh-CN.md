@@ -6,6 +6,8 @@
 
 让 AI 帮你筛选期刊文献、制作谱图册、整理核磁与活性数据、绘制化学结构和科研图片。
 
+查看[构效关系分析示例](docs/examples/sar/README.md)，比较同一取代在不同结构背景和靶点下的活性变化。
+
 查看 [JMC 文献精读示例](docs/examples/journal-review.md)，或[用模拟谱图制作两页谱图册](docs/examples/README.md)。
 
 **技能（skill）**可以理解为给 AI 准备好的操作方法和工具。安装后，直接告诉 AI 你想做什么。
@@ -24,6 +26,7 @@
 
 | 技能 | 用途 |
 | --- | --- |
+| [构效关系分析](skills/medchem-sar-analysis/SKILL.md) | 从结构和实测活性中寻找可比化合物对，检查反例、验证假设或回顾设计历程。 |
 | [药化期刊研读](skills/medchem-journal-seminar/SKILL.md) | 按时间和研究兴趣筛选论文，核对全文图表，整理组会材料。 |
 | [谱图册制作与检查](skills/spectrum-atlas/SKILL.md) | 将核实过的谱图编成 Word 图册，检查题注、页序、重复图片和裁切。 |
 | [核磁数据整理](skills/nmr-processing/SKILL.md) | 查找核磁文件，导出 Mnova 谱图，辅助处理与核对。 |
@@ -52,6 +55,7 @@ https://github.com/ESRShbb/MedChemSkills
 
 把文件的位置告诉 AI，再像平时一样提出要求：
 
+- 分析这组化合物的构效关系，哪些取代能改善活性？请列出最重要的反例和对应数据行。
 - 筛选一周内 JMC 发表的论文，按结合选择性这一主题列出阅读清单。
 - 把这些谱图按化合物编号排入 Word，每页一张，标出重复图。
 - “把这个 Mnova 文件里的氢谱和碳谱导出成图片。”

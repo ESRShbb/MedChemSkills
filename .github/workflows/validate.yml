@@ -23,5 +23,5 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
-      - run: python -m pip install -r skills/spectrum-atlas/requirements.txt -r skills/medchem-journal-seminar/requirements-office.txt
+      - run: python -m pip install -r skills/spectrum-atlas/requirements.txt -r skills/medchem-journal-seminar/requirements-office.txt -r skills/medchem-sar-analysis/requirements.txt
       - run: python -B scripts/validate.py

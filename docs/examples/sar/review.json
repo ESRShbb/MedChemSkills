@@ -1,0 +1,30 @@
+{
+  "cores": {
+    "aryl": "NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc([*:1])cc4)nn32)cc1"
+  },
+  "selectivity": [
+    {
+      "on": {
+        "target": "hCA IV"
+      },
+      "off": {
+        "target": "hCA I"
+      },
+      "basis": "Same study, method and Ki endpoint. Illustrative comparison only."
+    }
+  ],
+  "objectives": [
+    {
+      "panel": {
+        "target": "hCA IV"
+      },
+      "goal": "lower"
+    },
+    {
+      "panel": {
+        "target": "hCA I"
+      },
+      "goal": "higher"
+    }
+  ]
+}

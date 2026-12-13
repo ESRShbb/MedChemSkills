@@ -4,6 +4,8 @@
 
 ## English
 
+For [SAR analysis](skills/medchem-sar-analysis/SKILL.md), use a fresh Python 3.10–3.13 environment. From the repository root run `python -m pip install -r skills/medchem-sar-analysis/requirements.txt`. Try the [worked examples](docs/examples/sar/README.md). Local analysis requires no Office or ChemDraw installation.
+
 Start with the installation message in the README. The details below are for manual setup or for the AI doing the installation.
 
 1. Download the repository using GitHub's **Code → Download ZIP** and extract it, or run:
@@ -35,6 +37,8 @@ The `agents/openai.yaml` file is optional metadata for tools that use it. The sk
 
 ## 简体中文
 
+使用[构效关系分析](skills/medchem-sar-analysis/SKILL.md)时，在独立的 Python 3.10 至 3.13 环境下，从仓库根目录运行 `python -m pip install -r skills/medchem-sar-analysis/requirements.txt`。可先运行[演示案例](docs/examples/sar/README.md)。本地计算无需安装 Office 或 ChemDraw。
+
 优先使用首页的安装提示词。以下步骤供手动安装，或让 AI 安装时参考。
 
 1. 在 GitHub 点击 **Code → Download ZIP**，下载后解压。也可以使用上方的 `git clone` 命令。
@@ -47,6 +51,8 @@ Windows 上如果 `python` 指向旧解释器，改用 `py -3`。科研软件只
 `agents/openai.yaml` 是供部分工具使用的可选元数据，其他 Agent 可以直接读取技能说明和配套文件。技能正文及详细参考资料目前以英文维护。
 
 ## 日本語
+
+[構造活性相関の解析](skills/medchem-sar-analysis/SKILL.md)には Python 3.10～3.13 の独立した環境を使用し、リポジトリのルートで `python -m pip install -r skills/medchem-sar-analysis/requirements.txt` を実行してください。[実行例](docs/examples/sar/README.md)を用意しています。解析に Office や ChemDraw は不要です。
 
 まずは README のインストール用メッセージを使ってください。以下は手動で設定する場合や、インストールを行う AI 向けの手順です。
 

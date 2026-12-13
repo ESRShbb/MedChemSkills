@@ -10,10 +10,10 @@ Keep instructions general and concise. Use synthetic fixtures for public tests. 
 
 ## Run checks
 
-Python 3.10+ is required. Install the dependencies for the two new workflows in an isolated environment.
+Python 3.10+ is required. Install the dependencies for the portable tests in an isolated environment.
 
 ```sh
-python -m pip install -r skills/spectrum-atlas/requirements.txt -r skills/medchem-journal-seminar/requirements-office.txt
+python -m pip install -r skills/spectrum-atlas/requirements.txt -r skills/medchem-journal-seminar/requirements-office.txt -r skills/medchem-sar-analysis/requirements.txt
 python -B scripts/validate.py
 ```
 

@@ -1,0 +1,21 @@
+id,smiles,assay,target,endpoint,value,error,unit,source
+4,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccccc4)nn32)cc1,stopped-flow,hCA I,Ki,65.7,5.2,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+4,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccccc4)nn32)cc1,stopped-flow,hCA II,Ki,76.8,5.2,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+4,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccccc4)nn32)cc1,stopped-flow,hCA IV,Ki,4520,230,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+4,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccccc4)nn32)cc1,stopped-flow,hCA IX,Ki,97.2,4.8,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+4,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccccc4)nn32)cc1,stopped-flow,hCA XII,Ki,58.1,5.0,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+6,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(C)cc4)nn32)cc1,stopped-flow,hCA I,Ki,268.0,26.5,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+6,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(C)cc4)nn32)cc1,stopped-flow,hCA II,Ki,92.5,4.8,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+6,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(C)cc4)nn32)cc1,stopped-flow,hCA IV,Ki,1285,112,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+6,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(C)cc4)nn32)cc1,stopped-flow,hCA IX,Ki,34.8,2.0,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+6,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(C)cc4)nn32)cc1,stopped-flow,hCA XII,Ki,23.7,1.4,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+7,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(Cl)cc4)nn32)cc1,stopped-flow,hCA I,Ki,366.4,25.4,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+7,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(Cl)cc4)nn32)cc1,stopped-flow,hCA II,Ki,7.0,0.5,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+7,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(Cl)cc4)nn32)cc1,stopped-flow,hCA IV,Ki,28.5,1.8,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+7,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(Cl)cc4)nn32)cc1,stopped-flow,hCA IX,Ki,35.6,2.1,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+7,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(Cl)cc4)nn32)cc1,stopped-flow,hCA XII,Ki,9.5,0.6,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+8,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(F)cc4)nn32)cc1,stopped-flow,hCA I,Ki,78.7,4.7,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+8,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(F)cc4)nn32)cc1,stopped-flow,hCA II,Ki,6.1,0.5,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+8,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(F)cc4)nn32)cc1,stopped-flow,hCA IV,Ki,5.4,0.3,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+8,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(F)cc4)nn32)cc1,stopped-flow,hCA IX,Ki,39.1,3.2,nM,10.3390/ijms27062725 Scheme 1 and Table 1
+8,NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)Nc3c(C)c(-c4ccc(F)cc4)nn32)cc1,stopped-flow,hCA XII,Ki,8.7,0.5,nM,10.3390/ijms27062725 Scheme 1 and Table 1
